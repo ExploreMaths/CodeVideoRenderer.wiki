@@ -1,9 +1,3 @@
-本库用于生成输入代码的视频，相机会跟随光标移动。<br/>
-This library is used to generate videos of input code, with the camera following the cursor movement.
-
-> [!Tip]
-> 视频生成时间可能略长，请耐心等待。<br/>Video generation may take a little time, please be patient.
-
 # 创建视频对象 <br/>Creating a Video Object
 
 本库提供`CodeVideo`，您可以用它来创建一个视频对象。参数如下：<br/>
