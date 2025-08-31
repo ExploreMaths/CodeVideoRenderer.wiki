@@ -7,10 +7,6 @@ This library is used to generate videos of input code, with the camera following
 软件支持 Software Support：[$`\text{Manim}`$
 ](https://www.manim.community)
 
-> [!IMPORTANT]
-> 使用`manim`进行动画渲染，使用前请确保`manim`能够正常运行。<br/>
-Animation rendering is done with `manim`, please ensure `manim` runs properly before use.
-
 命令行安装：<br/>
 Command Line Installation：
 ```bash
