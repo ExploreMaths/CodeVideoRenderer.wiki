@@ -5,7 +5,9 @@ This library is used to generate videos of input code, with the camera following
 > 视频生成时间可能略长，请耐心等待。<br/>Video generation may take a little time, please be patient.
 
 软件支持 Software Support：[$`\text{Manim}`$
-](https://www.manim.community)[^1]
+](https://www.manim.community)(^1)
+
+(^1): Animation engine for explanatory math videos.
 
 > [!IMPORTANT]
 > 使用`manim`进行动画渲染，使用前请确保`manim`能够正常运行。<br/>
