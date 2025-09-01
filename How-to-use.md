@@ -1,4 +1,7 @@
-# 创建视频对象 <br/>Creating a Video Object
+> [!Tip]
+> 视频生成时间可能略长，请耐心等待。<br/>Video generation may take a little time, please be patient.
+
+### 创建视频对象<br/>Creating a Video Object
 
 本库提供`CodeVideo`，您可以用它来创建一个视频对象。参数如下：<br/>
 This library provides `CodeVideo`, which you can use to create a video object. The parameters are as follows:
@@ -30,17 +33,17 @@ This library uses `validate_call` from `pydantic`, which automatically checks pa
 | `font` | 代码显示字体。<br/>Font for code display. | `'Consolas'` |
 | `language` | 代码语言（用于语法高亮）。<br/>Code language (for syntax highlighting). | - |
 | `line_spacing` | 代码行间距。<br/>Line spacing of the code. | `0.7` |
-| `interval_range` | 字符显示的时间间隔范围（秒），元组形式，最小值为$`0.2`$。<br/>Time interval range (in seconds) for character display, in tuple form; minimum value is $`0.2`$. | `(0.2, 0.2)` |
-| `camera_floating_maximum_value` | 相机浮动的最大范围，值$`\geqslant 0`$。<br/>Maximum range of camera floating; value $`\geqslant 0`$. | `0.1` |
-| `camera_move_interval` | 相机自动移动的时间间隔（秒），值$`\geqslant 0`$。<br/>Time interval (in seconds) for automatic camera movement, value $`\geqslant 0`$. | `0.1` |
-| `camera_move_duration` | 相机移动的持续时间（秒），值$`\geqslant 0`$。<br/>Duration (in seconds) of camera movement, value $`\geqslant 0`$. | `0.5` |
+| `interval_range` | 字符显示的时间间隔范围（秒），元组形式，最小值为0.2。<br/>Time interval range (in seconds) for character display, in tuple form; minimum value is 0.2. | `(0.2, 0.2)` |
+| `camera_floating_maximum_value` | 相机浮动的最大范围，值小于等于0。<br/>Maximum range of camera floating; value less than or equal to 0. | `0.1` |
+| `camera_move_interval` | 相机自动移动的时间间隔（秒），值小于等于0。<br/>Time interval (in seconds) for automatic camera movement, valu less than or equal to 0. | `0.1` |
+| `camera_move_duration` | 相机移动的持续时间（秒），值小于等于0。<br/>Duration (in seconds) of camera movement, value less than or equal to 0. | `0.5` |
 | `screen_scale` | 屏幕缩放比例。<br/>Screen scaling ratio. | `0.5` |
 
 > [!CAUTION]
 > 所有带范围限制的参数均不能小于指定最小值，`code_string`与`code_file`不能同时传入。<br/>
 All parameters with range restrictions cannot be less than the specified minimum value, and `code_string` and `code_file` cannot be passed in at the same time.
 
-# 生成视频 <br/>Generating a Video
+### 生成视频<br/>Generating a Video
 
 你可以使用`CodeVideo`对象的`render`方法来生成视频，并在终端中查看视频的保存位置。<br/>
 You can use the `render` method of the `CodeVideo` object to generate a video, and check the video's save location in the terminal.
@@ -52,3 +55,5 @@ You can use the `render` method of the `CodeVideo` object to generate a video, a
 > video = CodeVideo(code_string="print('Hello World!')", language='python')
 > video.render()
 > ```
+>
+> ![CodeVideo.mp4](https://github.com/ZhuChongjing/CodeVideoRenderer/blob/main/CodeVideo.gif)
