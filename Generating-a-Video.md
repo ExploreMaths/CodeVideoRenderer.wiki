@@ -1,7 +1,7 @@
 > [!Tip]
 > 视频生成时间可能略长，请耐心等待。<br/>Video generation may take a little time, please be patient.
 
-### 生成视频<br/>Generating a Video
+### 生成视频<br/>
 
 你可以使用`CodeVideo`对象的`render`方法来生成视频，并在终端中查看视频的保存位置。<br/>
 You can use the `render` method of the `CodeVideo` object to generate a video, and check the video's save location in the terminal.
