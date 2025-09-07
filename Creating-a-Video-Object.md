@@ -6,7 +6,6 @@ CodeVideo(
     video_name: str = "CodeVideo",
     code_string: str = None,
     code_file: str = None,
-    font: str = 'Consolas',
     language: str = None,
     line_spacing: float = 0.7,
     interval_range: tuple[float, float] = (0.2, 0.2),
@@ -25,7 +24,6 @@ This library uses `validate_call` from `pydantic`, which automatically checks pa
 | `video_name` | 生成视频的文件。<br/>Name of the generated video file. | `"CodeVideo"` |
 | `code_string` | 直接传入的代码字符串。<br/>Directly passed code string. | - |
 | `code_file` | 代码文件路径。<br/>Path to the code file. | - |
-| `font` | 代码显示字体。<br/>Font for code display. | `'Consolas'` |
 | `language` | 代码语言（用于语法高亮）。<br/>Code language (for syntax highlighting). | - |
 | `line_spacing` | 代码行间距。<br/>Line spacing of the code. | `0.7` |
 | `interval_range` | 字符显示的时间间隔范围（秒），元组形式，最小值为0.2。<br/>Time interval range (in seconds) for character display, in tuple form; minimum value is 0.2. | `(0.2, 0.2)` |
