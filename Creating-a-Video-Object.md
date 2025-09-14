@@ -13,18 +13,18 @@ CodeVideo(
     camera_move_interval: float = 0.1,
     camera_move_duration: float = 0.5,
     screen_scale: float = 0.5
-)
+) -> code_video
 ```
 
 本库使用`pydantic`中的`validate_call`，在您传入参数时会自动检查参数类型，以确保其正确性。<br/>
 This library uses `validate_call` from `pydantic`, which automatically checks parameter types when you pass them in to ensure correctness.
     
 | 参数名<br/>Parameter Name | 说明<br/>Description | 默认值<br/>Default Value |
-| ---- | ---- | ---- |
+| ---- | ---- | :----: |
 | `video_name` | 生成视频的文件。<br/>Name of the generated video file. | `"CodeVideo"` |
-| `code_string` | 直接传入的代码字符串。<br/>Directly passed code string. | - |
-| `code_file` | 代码文件路径。<br/>Path to the code file. | - |
-| `language` | 代码语言（用于语法高亮）。<br/>Code language (for syntax highlighting). | - |
+| `code_string` | 直接传入的代码字符串。<br/>Directly passed code string. | `None` |
+| `code_file` | 代码文件路径。<br/>Path to the code file. | `None` |
+| `language` | 代码语言（用于语法高亮）。<br/>Code language (for syntax highlighting). | `None` |
 | `line_spacing` | 代码行间距。<br/>Line spacing of the code. | `0.7` |
 | `interval_range` | 字符显示的时间间隔范围（秒），元组形式，最小值为0.2。<br/>Time interval range (in seconds) for character display, in tuple form; minimum value is 0.2. | `(0.2, 0.2)` |
 | `camera_floating_maximum_value` | 相机浮动的最大范围，值小于等于0。<br/>Maximum range of camera floating; value less than or equal to 0. | `0.1` |
