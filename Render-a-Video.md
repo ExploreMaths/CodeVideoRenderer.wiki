@@ -7,7 +7,7 @@ def render(output: bool = True) -> None
 
 | 参数名<br/>Parameter Name | 说明<br/>Description | 默认值<br/>Default Value |
 | ---- | ---- | :----: |
-| `output` | 用于设置渲染时是否输出<br/>Set whether to output during rendering | `True` |
+| `output` | 用于设置渲染时是否输出。<br/>Set whether to output during rendering. | `True` |
 
 > [!NOTE]
 > 视频生成时间可能略长，请耐心等待。<br/>Video generation may take a little time, please be patient.
