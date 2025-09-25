@@ -18,10 +18,13 @@ class CodeVideo(
 
 本库使用`pydantic`中的`validate_call`，在您传入参数时会自动检查参数类型，以确保其正确性。<br/>
 This library uses `validate_call` from `pydantic`, which automatically checks parameter types when you pass them in to ensure correctness.
+
+> [!CAUTION]
+> `code_string`与`code_file`不能同时传入，且传入的代码中不能含有非ASCII字符。<br/>`code_string` and `code_file` cannot be passed in at the same time, and the passed code must not contain non-ASCII characters.
     
 | 参数名<br/>Parameter Name | 说明<br/>Description | 默认值<br/>Default Value |
 | ---- | ---- | :----: |
-| `video_name` | 生成视频的文件。<br/>Name of the generated video file. | `"CodeVideo"` |
+| `video_name` | 生成的视频文件名称。<br/>Name of the generated video file. | `"CodeVideo"` |
 | `code_string` | 直接传入的代码字符串。<br/>Directly passed code string. | `None` |
 | `code_file` | 代码文件路径。<br/>Path to the code file. | `None` |
 | `language` | 代码语言（用于语法高亮）。<br/>Code language (for syntax highlighting). | `None` |
@@ -31,7 +34,3 @@ This library uses `validate_call` from `pydantic`, which automatically checks pa
 | `camera_move_interval` | 相机自动移动的时间间隔（秒），值小于等于0。<br/>Time interval (in seconds) for automatic camera movement, valu less than or equal to 0. | `0.1` |
 | `camera_move_duration` | 相机移动的持续时间（秒），值小于等于0。<br/>Duration (in seconds) of camera movement, value less than or equal to 0. | `0.5` |
 | `screen_scale` | 屏幕缩放比例。<br/>Screen scaling ratio. | `0.5` |
-
-> [!CAUTION]
-> 所有带范围限制的参数均不能小于指定最小值，`code_string`与`code_file`不能同时传入。<br/>
-All parameters with range restrictions cannot be less than the specified minimum value, and `code_string` and `code_file` cannot be passed in at the same time.
