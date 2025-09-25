@@ -1,3 +1,20 @@
+<p align=center>
+  <img  src="https://github.com/ZhuChongjing/CodeVideoRenderer/blob/main/README_files/logo.jpg" width="200" alt="Image Loading..."/>
+</p>
+<p align=center>
+  <strong>
+    一个用于渲染代码视频的Python库
+  </strong>
+  <br/>
+  <strong>
+    <i>A Python library for rendering code videos</i>
+  </strong>
+</p>
+
+Install Requires: `manim>=0.17.0`, `pydantic>=2.0`
+
+--- 
+
 本库用于生成输入代码的视频，相机会跟随光标移动。<br/>
 This library is used to generate videos of input code, with the camera following the cursor movement.
 
