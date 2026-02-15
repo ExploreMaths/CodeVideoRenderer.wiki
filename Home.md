@@ -1,1 +1,8 @@
-Welcome to the CodeVideoRenderer wiki!
+告别枯燥录屏。利用 Python 核心模块，生成带有智能运镜、语法高亮和丝滑动画的专业视频。
+
+`CameraFollowCursorCV`是本库的核心类，专门设计用于模拟代码输入的动画过程。它通过逐行、逐字符的动画效果，配合平滑的摄像机跟随，创造出具有专业水准的代码演示视频。
+
+## 联系我们
+
+> [!NOTE]
+> 发现任何问题请发送至[我的邮箱](mailto:zhuchongjing_pypi@163.com)，欢迎大家来找茬，我们会尽快修复。
